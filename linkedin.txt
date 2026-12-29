@@ -1,0 +1,3 @@
+العنوان: SQL from the ground up: filtering, grouping, CTEs and joins
+الوصف: The Kaggle Intro to SQL exercises rebuilt as runnable SQL against SQLite, with tests that check every query's result.
+المهارات: SQL, SQLite, Data Analysis, Query Optimisation Basics
